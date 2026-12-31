@@ -1,0 +1,6 @@
+# Runtime dependencies for Windows; Python 3.12 recommended.
+numpy
+soundcard
+hidapi
+pystray
+Pillow
